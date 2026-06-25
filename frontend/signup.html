@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Feedback System - Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="auth-wrapper">
+        <div class="hero-panel">
+            <p class="tag">STUDENT REGISTRATION</p>
+            <h1>Join the feedback system.</h1>
+            <p class="hero-text">
+                Create your account and start submitting attendance and meal feedback
+                through a clean, modern interface.
+            </p>
+        </div>
+
+        <div class="auth-card">
+            <h2>Sign Up</h2>
+            <p class="auth-subtext">Create your student account</p>
+
+            <input type="text" id="signupName" placeholder="Full name">
+            <input type="email" id="signupEmail" placeholder="Email">
+            <input type="password" id="signupPassword" placeholder="Password">
+            <p class="auth-hint">Password must be at least 8 characters and include letters and numbers.</p>
+            <button class="primary-btn" onclick="signup()">Create Account</button>
+
+            <p id="signupMessage" class="form-message"></p>
+
+            <p class="switch-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

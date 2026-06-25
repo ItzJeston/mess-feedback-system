@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Feedback System - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="auth-wrapper">
+        <div class="hero-panel">
+            <p class="tag">SMART MESS MANAGEMENT</p>
+            <h1>Better food feedback.<br>Cleaner decisions.</h1>
+            <p class="hero-text">
+                Track attendance, collect meal feedback, and help administrators
+                improve mess quality with structured data.
+            </p>
+        </div>
+
+        <div class="auth-card">
+            <h2>Login</h2>
+            <p class="auth-subtext">Access your student or admin dashboard</p>
+
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <button class="primary-btn" onclick="login()">Login</button>
+
+            <p id="message" class="form-message"></p>
+
+            <p class="switch-text">
+                New student?
+                <a href="signup.html">Create an account</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

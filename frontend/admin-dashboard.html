@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <div class="topbar">
+            <div>
+                <p class="tag">ADMIN PORTAL</p>
+                <h1>Mess Reports Dashboard</h1>
+            </div>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+    <h2>Manage Meals (CRUD)</h2>
+
+    <input type="text" id="mealType" placeholder="Meal Type (breakfast/lunch/dinner)">
+    <input type="date" id="mealDate">
+
+    <button onclick="createMeal()">Add Meal</button>
+
+    <input type="number" id="updateMealId" placeholder="Meal ID to update">
+    <button onclick="updateMeal()">Update Meal</button>
+
+    <input type="number" id="deleteMealId" placeholder="Meal ID to delete">
+    <button onclick="deleteMeal()">Delete Meal</button>
+
+    <button onclick="loadMeals()">Load All Meals</button>
+
+    <pre id="mealList">No meals loaded.</pre>
+
+    <p id="mealMessage" class="form-message"></p>
+</div>
+<div class="card">
+    <h2>Manage Menu Items</h2>
+
+    <input type="number" id="menuMealId" placeholder="Meal ID">
+    <input type="text" id="menuItemName" placeholder="Menu item name">
+
+    <button onclick="createMenuItem()">Add Menu Item</button>
+
+    <p id="menuMessage" class="form-message"></p>
+</div>
+            <div class="card">
+                <h2>Average Meal Ratings</h2>
+                <p>View average feedback score grouped by meal.</p>
+                <button onclick="loadAverageRatings()">Load Average Ratings</button>
+                <pre id="averageRatings">No data loaded yet.</pre>
+            </div>
+
+            <div class="card">
+                <h2>Attendance Report</h2>
+                <p>View the number of students marked present per meal.</p>
+                <button onclick="loadAttendanceReport()">Load Attendance Report</button>
+                <pre id="attendanceReport">No data loaded yet.</pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

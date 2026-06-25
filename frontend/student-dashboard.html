@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <div class="topbar">
+            <div>
+                <p class="tag">STUDENT PORTAL</p>
+                <h1>Welcome, <span id="studentName">Student</span></h1>
+            </div>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h2>Mark Attendance</h2>
+                <p>Select the meal and mark your attendance.</p>
+
+                <select id="attendanceMealId">
+                <option value="">Select meal</option>
+                </select>
+                <select id="attendanceStatus">
+                    <option value="present">Present</option>
+                    <option value="absent">Absent</option>
+                </select>
+                <button onclick="markAttendance()">Submit Attendance</button>
+            </div>
+
+            <div class="card" style="margin-top: 22px;">
+    <h2>Available Meals & Menu</h2>
+    <p>Students can view meal schedules and menu items here.</p>
+    <div id="mealMenuList"></div>
+</div>
+
+            <div class="card">
+                <h2>Submit Feedback</h2>
+                <p>Rate your meal and share your comments.</p>
+
+                <select id="feedbackMealId">
+                <option value="">Select meal</option>
+                </select>
+                <input type="number" id="rating" placeholder="Rating (1-5)" min="1" max="5">
+                <textarea id="comment" rows="5" placeholder="Write your feedback"></textarea>
+                <button onclick="submitFeedback()">Submit Feedback</button>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 22px;">
+            <h2>Status</h2>
+            <p id="studentMessage" class="form-message"></p>
+        </div>
+    </div>
+
+ <script src="app.js"></script>
+<script>
+    const userName = localStorage.getItem("user_name");
+    if (userName) {
+        document.getElementById("studentName").textContent = userName;
+    }
+
+    loadMealsIntoDropdowns();
+    loadMealsWithMenu();
+</script>
+</body>
+</html>
